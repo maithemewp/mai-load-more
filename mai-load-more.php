@@ -17,7 +17,7 @@ namespace Mai\LoadMore;
 defined( 'ABSPATH' ) || exit;
 
 // Must be at the top of the file.
-use YahnisElsts\PluginUpdateChecker\v5\PucFactory;
+use YahnisElsts\PluginUpdateChecker\v6\PucFactory;
 
 // Classes.
 require_once __DIR__ . '/classes/class-load-more.php';
@@ -62,7 +62,7 @@ add_action( 'plugins_loaded', __NAMESPACE__ . '\updater' );
  */
 function updater() {
 	// Bail if plugin updater is not loaded.
-	if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v5\PucFactory' ) ) {
+	if ( ! class_exists( 'YahnisElsts\PluginUpdateChecker\v6\PucFactory' ) ) {
 		return;
 	}
 
