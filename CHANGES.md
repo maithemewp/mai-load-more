@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.4 (2026-12-07)
+
+* Changed: Updated the plugin updater to version 6.0.
+
 ## 0.4.3
 
 * Fixed: The Load More button no longer appears under Mai Post Grid on Mai Engine 2.40.0+, where grids now default to `no_found_rows` for speed. Load-more grids now opt back into the post count so the initial render has accurate pagination totals; subsequent AJAX page loads stay optimized.
