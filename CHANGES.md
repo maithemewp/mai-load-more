@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.4.5 (2026-12-09)
+
+* Changed: Rebuilt the script with `@wordpress/scripts` 37. It is now minified and ships without a source map.
+* Changed: [Developers] Plugin updates no longer download development files.
+
 ## 0.4.4 (2026-12-07)
 
 * Changed: Updated the plugin updater to version 6.0.
